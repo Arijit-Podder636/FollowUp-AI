@@ -4,7 +4,7 @@ import { $, cl, esc, dueChip, prChip, nextAction, toast, performAction, skeleton
 
 const greet = () => {
   const h = new Date().getHours();
-  return h < 12 ? 'Good morning' : h < 17 ? 'Good afternoon' : 'Good evening';
+    return h >= 5 && h < 12 ? 'Good morning' : h >= 12 && h < 17 ? 'Good afternoon' : h >= 17 && h < 22 ? 'Good evening' : 'Welcome back';
 };
 
 function attnCard(f) {
