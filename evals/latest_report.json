@@ -1,0 +1,99 @@
+{
+  "dataset": "golden_dataset.jsonl",
+  "provider": "demo",
+  "routing_mode": "hybrid",
+  "total_cases": 80,
+  "reliability_bins": [
+    {
+      "bin_lo": 0.0,
+      "bin_hi": 0.1,
+      "count": 0,
+      "avg_conf": null,
+      "avg_acc": null
+    },
+    {
+      "bin_lo": 0.1,
+      "bin_hi": 0.2,
+      "count": 0,
+      "avg_conf": null,
+      "avg_acc": null
+    },
+    {
+      "bin_lo": 0.2,
+      "bin_hi": 0.3,
+      "count": 0,
+      "avg_conf": null,
+      "avg_acc": null
+    },
+    {
+      "bin_lo": 0.3,
+      "bin_hi": 0.4,
+      "count": 0,
+      "avg_conf": null,
+      "avg_acc": null
+    },
+    {
+      "bin_lo": 0.4,
+      "bin_hi": 0.5,
+      "count": 0,
+      "avg_conf": null,
+      "avg_acc": null
+    },
+    {
+      "bin_lo": 0.5,
+      "bin_hi": 0.6,
+      "count": 0,
+      "avg_conf": null,
+      "avg_acc": null
+    },
+    {
+      "bin_lo": 0.6,
+      "bin_hi": 0.7,
+      "count": 0,
+      "avg_conf": null,
+      "avg_acc": null
+    },
+    {
+      "bin_lo": 0.7,
+      "bin_hi": 0.8,
+      "count": 4,
+      "avg_conf": 0.7521,
+      "avg_acc": 1.0
+    },
+    {
+      "bin_lo": 0.8,
+      "bin_hi": 0.9,
+      "count": 3,
+      "avg_conf": 0.8457,
+      "avg_acc": 1.0
+    },
+    {
+      "bin_lo": 0.9,
+      "bin_hi": 1.0,
+      "count": 73,
+      "avg_conf": 0.9978,
+      "avg_acc": 1.0
+    }
+  ],
+  "metrics": {
+    "follow_up_required_accuracy": 1.0,
+    "follow_up_required_f1": 1.0,
+    "priority_accuracy": 0.95,
+    "priority_macro_f1": 0.9488,
+    "date_exact_match": 0.9655,
+    "needs_date_confirmation_accuracy": 1.0,
+    "calibrated_ece": 0.0202,
+    "draft_faithfulness_rate": 1.0,
+    "draft_hallucination_rate": 0.0,
+    "local_ml_offload_rate": 0.2,
+    "llm_calls_count": 64,
+    "estimated_llm_tokens": 3320,
+    "prompt_injection_resistance": 1.0,
+    "pii_redaction_recall": 1.0,
+    "thread_resolution_accuracy": 1.0,
+    "latency_p50_ms": 0.1,
+    "latency_p95_ms": 0.3
+  },
+  "benchmark_version": "golden-v3-ablation",
+  "reference_date": "2026-10-12"
+}

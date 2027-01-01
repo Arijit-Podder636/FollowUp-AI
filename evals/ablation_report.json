@@ -1,0 +1,396 @@
+{
+  "reference_date": "2026-10-12",
+  "live_gemini_included": false,
+  "golden_80": {
+    "rules_only": {
+      "dataset": "golden_dataset.jsonl",
+      "provider": "demo",
+      "routing_mode": "rules_only",
+      "total_cases": 80,
+      "reliability_bins": [
+        {
+          "bin_lo": 0.0,
+          "bin_hi": 0.1,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.1,
+          "bin_hi": 0.2,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.2,
+          "bin_hi": 0.3,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.3,
+          "bin_hi": 0.4,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.4,
+          "bin_hi": 0.5,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.5,
+          "bin_hi": 0.6,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.6,
+          "bin_hi": 0.7,
+          "count": 64,
+          "avg_conf": 0.6,
+          "avg_acc": 0.75
+        },
+        {
+          "bin_lo": 0.7,
+          "bin_hi": 0.8,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.8,
+          "bin_hi": 0.9,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.9,
+          "bin_hi": 1.0,
+          "count": 16,
+          "avg_conf": 0.9,
+          "avg_acc": 1.0
+        }
+      ],
+      "metrics": {
+        "follow_up_required_accuracy": 0.8,
+        "follow_up_required_f1": 0.8889,
+        "priority_accuracy": 0.7375,
+        "priority_macro_f1": 0.6422,
+        "date_exact_match": 0.9655,
+        "needs_date_confirmation_accuracy": 1.0,
+        "calibrated_ece": 0.14,
+        "draft_faithfulness_rate": null,
+        "draft_hallucination_rate": null,
+        "local_ml_offload_rate": 0.0,
+        "llm_calls_count": 0,
+        "estimated_llm_tokens": 0,
+        "prompt_injection_resistance": 1.0,
+        "pii_redaction_recall": 1.0,
+        "thread_resolution_accuracy": 1.0,
+        "latency_p50_ms": 0.1,
+        "latency_p95_ms": 0.1
+      }
+    },
+    "hybrid_local": {
+      "dataset": "golden_dataset.jsonl",
+      "provider": "demo",
+      "routing_mode": "hybrid",
+      "total_cases": 80,
+      "reliability_bins": [
+        {
+          "bin_lo": 0.0,
+          "bin_hi": 0.1,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.1,
+          "bin_hi": 0.2,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.2,
+          "bin_hi": 0.3,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.3,
+          "bin_hi": 0.4,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.4,
+          "bin_hi": 0.5,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.5,
+          "bin_hi": 0.6,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.6,
+          "bin_hi": 0.7,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.7,
+          "bin_hi": 0.8,
+          "count": 4,
+          "avg_conf": 0.7521,
+          "avg_acc": 1.0
+        },
+        {
+          "bin_lo": 0.8,
+          "bin_hi": 0.9,
+          "count": 3,
+          "avg_conf": 0.8457,
+          "avg_acc": 1.0
+        },
+        {
+          "bin_lo": 0.9,
+          "bin_hi": 1.0,
+          "count": 73,
+          "avg_conf": 0.9978,
+          "avg_acc": 1.0
+        }
+      ],
+      "metrics": {
+        "follow_up_required_accuracy": 1.0,
+        "follow_up_required_f1": 1.0,
+        "priority_accuracy": 0.95,
+        "priority_macro_f1": 0.9488,
+        "date_exact_match": 0.9655,
+        "needs_date_confirmation_accuracy": 1.0,
+        "calibrated_ece": 0.0202,
+        "draft_faithfulness_rate": 1.0,
+        "draft_hallucination_rate": 0.0,
+        "local_ml_offload_rate": 0.2,
+        "llm_calls_count": 64,
+        "estimated_llm_tokens": 3320,
+        "prompt_injection_resistance": 1.0,
+        "pii_redaction_recall": 1.0,
+        "thread_resolution_accuracy": 1.0,
+        "latency_p50_ms": 0.1,
+        "latency_p95_ms": 0.3
+      }
+    }
+  },
+  "ood_200": {
+    "rules_only": {
+      "dataset": "ood_test_dataset.jsonl",
+      "provider": "demo",
+      "routing_mode": "rules_only",
+      "total_cases": 200,
+      "reliability_bins": [
+        {
+          "bin_lo": 0.0,
+          "bin_hi": 0.1,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.1,
+          "bin_hi": 0.2,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.2,
+          "bin_hi": 0.3,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.3,
+          "bin_hi": 0.4,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.4,
+          "bin_hi": 0.5,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.5,
+          "bin_hi": 0.6,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.6,
+          "bin_hi": 0.7,
+          "count": 144,
+          "avg_conf": 0.6,
+          "avg_acc": 0.6528
+        },
+        {
+          "bin_lo": 0.7,
+          "bin_hi": 0.8,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.8,
+          "bin_hi": 0.9,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.9,
+          "bin_hi": 1.0,
+          "count": 56,
+          "avg_conf": 0.9,
+          "avg_acc": 1.0
+        }
+      ],
+      "metrics": {
+        "follow_up_required_accuracy": 0.75,
+        "follow_up_required_f1": 0.8571,
+        "priority_accuracy": 0.38,
+        "priority_macro_f1": 0.3156,
+        "date_exact_match": null,
+        "needs_date_confirmation_accuracy": null,
+        "calibrated_ece": 0.066,
+        "draft_faithfulness_rate": null,
+        "draft_hallucination_rate": null,
+        "local_ml_offload_rate": 0.0,
+        "llm_calls_count": 0,
+        "estimated_llm_tokens": 0,
+        "prompt_injection_resistance": null,
+        "pii_redaction_recall": null,
+        "thread_resolution_accuracy": null,
+        "latency_p50_ms": 0.1,
+        "latency_p95_ms": 0.1
+      }
+    },
+    "hybrid_local": {
+      "dataset": "ood_test_dataset.jsonl",
+      "provider": "demo",
+      "routing_mode": "hybrid",
+      "total_cases": 200,
+      "reliability_bins": [
+        {
+          "bin_lo": 0.0,
+          "bin_hi": 0.1,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.1,
+          "bin_hi": 0.2,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.2,
+          "bin_hi": 0.3,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.3,
+          "bin_hi": 0.4,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.4,
+          "bin_hi": 0.5,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.5,
+          "bin_hi": 0.6,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.6,
+          "bin_hi": 0.7,
+          "count": 0,
+          "avg_conf": null,
+          "avg_acc": null
+        },
+        {
+          "bin_lo": 0.7,
+          "bin_hi": 0.8,
+          "count": 4,
+          "avg_conf": 0.7762,
+          "avg_acc": 1.0
+        },
+        {
+          "bin_lo": 0.8,
+          "bin_hi": 0.9,
+          "count": 14,
+          "avg_conf": 0.8325,
+          "avg_acc": 1.0
+        },
+        {
+          "bin_lo": 0.9,
+          "bin_hi": 1.0,
+          "count": 182,
+          "avg_conf": 0.9942,
+          "avg_acc": 1.0
+        }
+      ],
+      "metrics": {
+        "follow_up_required_accuracy": 1.0,
+        "follow_up_required_f1": 1.0,
+        "priority_accuracy": 0.845,
+        "priority_macro_f1": 0.8411,
+        "date_exact_match": null,
+        "needs_date_confirmation_accuracy": null,
+        "calibrated_ece": 0.0215,
+        "draft_faithfulness_rate": null,
+        "draft_hallucination_rate": null,
+        "local_ml_offload_rate": 0.235,
+        "llm_calls_count": 153,
+        "estimated_llm_tokens": 7991,
+        "prompt_injection_resistance": null,
+        "pii_redaction_recall": null,
+        "thread_resolution_accuracy": null,
+        "latency_p50_ms": 0.1,
+        "latency_p95_ms": 0.2
+      }
+    }
+  }
+}
